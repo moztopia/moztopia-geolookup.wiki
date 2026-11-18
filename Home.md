@@ -2,7 +2,7 @@
 
 GeoLookup is the planned Laravel package `moztopia/geolookup` for local administrative address search, postal-code lookup and coordinate-to-location lookup. Applications provide their own interfaces; GeoLookup supplies the backend.
 
-**Status: planning and dataset research, 18 November 2026. No package release, endpoints or SDK-generation commands are implemented yet.** This page records agreed direction, not an installation guide for working software.
+**Status: package foundation implemented at source version 0.1.0, 18 November 2026. HTTP endpoints, lookup services and SDK generation remain planned.** Country coverage is still under investigation.
 
 ## Administrative locations
 
@@ -27,7 +27,7 @@ Proposed command name: `php artisan moztopia:geolookup:api --generate=python`. T
 
 ## Installation direction
 
-Laravel is required. PHP minimum: 8.4.27. Supported Laravel versions remain to be selected and tested.
+Laravel is required. PHP minimum: 8.4.27. Laravel 12 and 13 are supported. Tested: Laravel 12.73.0/Testbench 10 with PHP 8.4.27 and 8.5.12; Laravel 13.43.0/Testbench 11 with PHP 8.4.27.
 
 Selective country installation is agreed, with boundary data optional. An explicit interactive Artisan installer is proposed after Composer installation, with equivalent non-interactive options for automation. Ordinary dependency scripts do not provide a reliable Composer installation wizard.
 
@@ -49,6 +49,14 @@ Research continues with available sources; absent data is tracked for joint foll
 
 [GeoLookup Project](https://github.com/orgs/moztopia/projects/58) · [Repository](https://github.com/moztopia/moztopia-geolookup) · [Moztopia](https://moztopia.com)
 
-Source baseline: local parent initialization commit `f847fc4ab0ebb7a17c65c6ae9670a47868a6a720`; no parent package release exists. Initial documentation work: [issue #8](https://github.com/moztopia/moztopia-geolookup/issues/8).
+Initial planning baseline: local parent initialization commit `f847fc4ab0ebb7a17c65c6ae9670a47868a6a720`; this was the empty repository baseline before the foundation. Initial documentation work: [issue #8](https://github.com/moztopia/moztopia-geolookup/issues/8).
+
+## Implemented foundation: 0.1.0
+
+[Source version 0.1.0](https://github.com/moztopia/moztopia-geolookup/tree/0.1.0) pins merge commit `d064710d43b0c0dee79d42801623a0069f3c22d9` from [PR #13](https://github.com/moztopia/moztopia-geolookup/pull/13). The package has Composer metadata, automatic provider discovery, host-overridable/publishable configuration, Pest/Testbench tests and an actual consumer-install smoke script. [Installation and development instructions](https://github.com/moztopia/moztopia-geolookup/blob/0.1.0/README.md) describe the working foundation.
+
+A real Laravel 13 consumer passed Composer path installation/discovery, configuration publication and configuration caching. No runtime server, CI or Packagist publication is configured. HTTP is disabled by default and no dataset is automatically downloaded. The future SQLite path is configured but no storage adapter or import pipeline is implemented in 0.1.0.
+
+PHP source uses Apache-2.0 with the owner-provided `NOTICE`; data licenses remain independent. The HTTP/OpenAPI implementation is tracked separately in [issue #12](https://github.com/moztopia/moztopia-geolookup/issues/12).
 
 by-dolly
