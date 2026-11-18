@@ -1,4 +1,4 @@
-![Moztopia GeoLookup logo](https://github.com/moztopia/moztopia-geolookup/blob/develop/logo.png?raw=true)
+![Moztopia GeoLookup logo](https://github.com/moztopia/moztopia-geolookup/blob/main/logo.png?raw=true)
 
 [Documentation home](Home)
 

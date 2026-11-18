@@ -2,18 +2,26 @@
 
 Laravel 12 or 13, PHP 8.4.27+ within 8.4 or 8.5.12+ within 8.5. Querying/provisioning datasets also needs PDO SQLite with FTS5; provider discovery and the default disabled HTTP interface do not require installed data.
 
-Until package publication, add a path repository in a consuming Laravel application's `composer.json`:
+Until Packagist publication, add the public VCS repository to the consuming Laravel application's `composer.json`:
+
+```json
+{"repositories": [{"type": "vcs", "url": "https://github.com/moztopia/moztopia-geolookup"}]}
+```
+
+Install the released package and publish its configuration:
+
+```bash
+composer require moztopia/geolookup:^0.9.0
+php artisan vendor:publish --tag=geolookup-config
+```
+
+For local package development, replace the VCS entry with a path repository pointing to your source checkout:
 
 ```json
 {"repositories": [{"type": "path", "url": "/path/to/moztopia-geolookup"}]}
 ```
 
-Then execute:
-
-```bash
-composer require moztopia/geolookup:dev-develop
-php artisan vendor:publish --tag=geolookup-config
-```
+Check out `develop` in that source checkout and require `dev-develop` in the consuming application. Released consumers should use the numeric constraint above.
 
 Laravel discovers the provider automatically. The package never downloads data or prompts during Composer installation. No application database migrations, queue workers, scheduler or UI are required.
 

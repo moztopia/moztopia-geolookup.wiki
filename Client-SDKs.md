@@ -19,7 +19,7 @@ For 0.2.0, generation was validated with OpenAPI Generator 7.27.0. Python 3.13/P
 
 Artisan wrapper availability and other unfinished product work are listed in [coverage and roadmap](Data-and-Licensing#roadmap).
 
-For 0.3.0, all three targets were regenerated successfully with OpenAPI Generator 7.27.0 after adding API-root discovery. The model compilation/deserialization evidence above applies to 0.2.0; no new SDK compilation run is implied by regeneration. The checked-in [presets](https://github.com/moztopia/moztopia-geolookup/tree/0.3.0/sdk/presets) are authoritative for package metadata.
+For 0.3.0, all three targets were regenerated successfully with OpenAPI Generator 7.27.0 after adding API-root discovery. The model compilation/deserialization evidence above applies to 0.2.0; no new SDK compilation run is implied by regeneration. The checked-in [presets](https://github.com/moztopia/moztopia-geolookup/tree/0.9.0/sdk/presets) are authoritative for package metadata.
 
 [Documentation home](Home)
 

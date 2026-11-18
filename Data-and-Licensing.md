@@ -23,11 +23,11 @@ Names, postal associations and boundaries are audited separately. Sources, versi
 - [Australia](https://github.com/moztopia/moztopia-geolookup/issues/6)
 - [Licensing and deployment clearance](https://github.com/moztopia/moztopia-geolookup/issues/7)
 
-The [versioned fixture provenance record](https://github.com/moztopia/moztopia-geolookup/blob/0.3.0/tests/Fixtures/README.md) is the maintained source for test facts and attribution. All fixture polygons, the synthetic village, ZZ nodes and prefix examples are artificial. Populated-place points and statistical approximations do not establish official administrative boundaries. See [dataset provisioning](Installation#provision-a-local-dataset) for geometry and producer responsibilities.
+The [versioned fixture provenance record](https://github.com/moztopia/moztopia-geolookup/blob/0.9.0/tests/Fixtures/README.md) is the maintained source for test facts and attribution. All fixture polygons, the synthetic village, ZZ nodes and prefix examples are artificial. Populated-place points and statistical approximations do not establish official administrative boundaries. See [dataset provisioning](Installation#provision-a-local-dataset) for geometry and producer responsibilities.
 
 ## Licensing
 
-PHP source uses [Apache-2.0](https://github.com/moztopia/moztopia-geolookup/blob/0.3.0/LICENSE). Preserve the exact [Moztopia NOTICE](https://github.com/moztopia/moztopia-geolookup/blob/0.3.0/NOTICE); that file is authoritative.
+PHP source uses [Apache-2.0](https://github.com/moztopia/moztopia-geolookup/blob/0.9.0/LICENSE). Preserve the exact [Moztopia NOTICE](https://github.com/moztopia/moztopia-geolookup/blob/0.9.0/NOTICE); that file is authoritative.
 
 Third-party dataset licenses are independent of the source-code license. Research acquisition and a passing import are not legal deployment or redistribution clearance. License/source gaps remain tracked for later resolution with the owner.
 
@@ -38,7 +38,7 @@ The broader [product initiative #10](https://github.com/moztopia/moztopia-geoloo
 - [Artisan SDK-generation wrapper #14](https://github.com/moztopia/moztopia-geolookup/issues/14): `php artisan moztopia:geolookup:api --generate=python`, with the three friendly client targets.
 - [Country/optional-boundary installer #15](https://github.com/moztopia/moztopia-geolookup/issues/15): explicit interactive setup after Composer installation, with equivalent non-interactive options. Ordinary dependency installation is not a reliable wizard.
 
-The repository remains private. Packagist publication, CI and deployment are not configured.
+The repository is public. Packagist publication, CI and deployment are not configured.
 
 [Documentation home](Home)
 

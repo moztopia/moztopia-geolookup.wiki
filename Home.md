@@ -7,9 +7,11 @@
 - [Development and validation](Development)
 - [Data coverage, licensing and roadmap](Data-and-Licensing)
 
-These guides describe source [0.3.0](https://github.com/moztopia/moztopia-geolookup/tree/0.3.0), exact API integration merge `2d5b1ae49dc2c81c92d41c307d83460b1ea09d1d` from [PR #19](https://github.com/moztopia/moztopia-geolookup/pull/19). The repository README is the brief overview; detailed instructions are maintained here. Documentation and the supplied logo were integrated by [PR #20](https://github.com/moztopia/moztopia-geolookup/pull/20), exact parent merge `095e2b9a04397f6018bdebff7a4b9d49a30045b2`, without changing the runtime version.
+Current release: [GeoLookup 0.9.0 — Leif](https://github.com/moztopia/moztopia-geolookup/releases/tag/0.9.0).
 
-Versioned contracts, presets, schemas, fixture provenance, LICENSE and NOTICE remain authoritative source files and are linked by the relevant guide. This documentation consolidation is tracked in [issue #18](https://github.com/moztopia/moztopia-geolookup/issues/18).
+The immutable `0.9.0` tag selects source `a379ff39a2e0215e8d51257498af20d7f238c74b`. [Promotion PR #23](https://github.com/moztopia/moztopia-geolookup/pull/23) merged it into `main` at `25cc4e0cb41ef033576d2d6d8559b0038d57aece`; both Git trees are identical. Release work and the owner's selected name/version are recorded in [issue #21](https://github.com/moztopia/moztopia-geolookup/issues/21).
+
+Versioned contracts, presets, schemas, fixture provenance, LICENSE and NOTICE remain authoritative source files and are linked by the relevant guide. The repository README remains a brief overview linking to these guides.
 
 [Repository](https://github.com/moztopia/moztopia-geolookup) · [GeoLookup Project](https://github.com/orgs/moztopia/projects/58) · [Moztopia](https://moztopia.com)
 

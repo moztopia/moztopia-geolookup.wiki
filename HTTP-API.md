@@ -19,7 +19,7 @@ Package-handled errors always use JSON `{error: {code, message, fields}}`, inclu
 
 The API root returns the OpenAPI YAML directly with `Content-Type: application/yaml`, with or without a trailing slash. `/openapi.yaml` remains an equivalent alias. Both use the configured prefix and middleware and work without a dataset. After upgrading, rebuild any host route cache with `php artisan route:cache`. You can also execute `php artisan vendor:publish --tag=geolookup-openapi` to copy the canonical file to `openapi/geolookup.yaml`. Static published copies keep the canonical default server URL; configure generated clients with the actual application URL/prefix. See [client generation](Client-SDKs).
 
-The authoritative operation IDs, parameters and response schemas are in the [versioned OpenAPI contract](https://github.com/moztopia/moztopia-geolookup/blob/0.3.0/openapi.yaml). Shared name/postal matching rules and PHP calls are described in the [PHP API guide](PHP-API).
+The authoritative operation IDs, parameters and response schemas are in the [versioned OpenAPI contract](https://github.com/moztopia/moztopia-geolookup/blob/0.9.0/openapi.yaml). Shared name/postal matching rules and PHP calls are described in the [PHP API guide](PHP-API).
 
 [Documentation home](Home)
 
