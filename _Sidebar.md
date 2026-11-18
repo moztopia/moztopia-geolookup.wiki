@@ -8,3 +8,4 @@
 - [Client SDK generation](Client-SDKs)
 - [Development and validation](Development)
 - [Data coverage, licensing and roadmap](Data-and-Licensing)
+- [Community and Discussions](Community)

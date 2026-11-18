@@ -6,6 +6,7 @@
 - [Client SDK generation](Client-SDKs)
 - [Development and validation](Development)
 - [Data coverage, licensing and roadmap](Data-and-Licensing)
+- [Community and Discussions](Community)
 
 Current release: [GeoLookup 0.9.0 — Leif](https://github.com/moztopia/moztopia-geolookup/releases/tag/0.9.0).
 
